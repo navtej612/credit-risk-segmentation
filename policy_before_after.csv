@@ -1,0 +1,3 @@
+Scenario,Loans_Approved,Approval_Rate_Pct,Default_Rate_Pct,Defaulted_Principal
+Before Policy (Current Portfolio),32574,100.0,21.82,77090375
+After Policy (DTI < 30% & Grades A-C),24292,74.57,8.39,13879925

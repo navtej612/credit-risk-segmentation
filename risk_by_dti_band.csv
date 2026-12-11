@@ -1,0 +1,5 @@
+dti_band,total_loans,avg_loan_amnt,defaulted_principal,default_rate_pct
+1. Low (<15%),15930,6403.0,11114575,12.13
+2. Moderate (15-29%),12360,11623.0,24400450,19.17
+3. High (30-44%),3634,15192.0,33372450,63.81
+4. Severe (45%+),650,17610.0,8202900,74.62
